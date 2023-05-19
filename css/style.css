@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: sans-serif;
+    background: #E5E5E5;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 12px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header__nav {
+    background: #322E41;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__list {
+    display: flex;
+    align-items: center;
+}
+
+.header__link {
+    padding: 23px;
+    color: #FFFFFF;
+    transition: .5s;
+}
+
+.header__link:hover {
+    background: #FFFFFF;
+    color: #D47300;
+}
+
+/* =====================================header content start============================= */
+
+
+.header__content {
+    background: url(../image/nike.jpg) no-repeat center  center / cover;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__nike {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #FFFFFF;
+    font-size: 50px;
+}
+
+.header__txt {
+    font-size: 18px;
+    color:#FFFFFF;
+}
+
+/* ===========================================section start================================= */
+
+.products {
+    margin: -30px 0px 30px;
+}
+
+.products__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.products__item {
+    max-width: 540px;
+    width: 100%;
+    background: #FFFFFF;
+    border-radius: 6px;
+}
+
+
+.products__image {
+   margin: 15px;
+}
+
+.products__title {
+    color: #2C2A2A;
+    font-size: 22px;
+    margin-left: 15px;
+    margin-bottom: 15px;
+}
+
+.product__cards {
+    display: flex;
+    flex-wrap:wrap ;
+    max-width: 540px;
+    width: 100%;
+    gap: 30px;
+
+}
+
+.products__txt {
+    line-height: 19px;
+    color: #9B9B9B;
+    padding: 0 15px 15px;
+}
+
+.product__card {
+    max-width: 255px;
+    width: 100%;
+    background: #FFFFFF;
+    border-radius: 6px;
+}
+
+.product__image {
+    width: 80px;
+    height: 80px;
+    border: 2px solid  #D47300;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 88px;
+}
+
+.product__img {
+    width: 75px;
+    height: 50px;
+    object-fit: cover;
+    object-position: -14px -5px ;
+}
+
+.product__title {
+    text-align: center;
+    font-size: 22px;
+    line-height: 6px;
+    color: #2C2A2A;
+    margin-bottom: 10px;
+}
+
+.product__txt {
+    text-align: center;
+    line-height: 16px;
+    color: #9B9B9B;
+    padding-bottom: 15px;
+}
+
+
+.footer {
+    background: #322e41;
+    padding: 30px 0;
+}
+.footer__form {
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    width: 100%;
+}
+.footer__form * {
+    background: #fff;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+}
+.footer__massage {
+    max-height: 86px;
+    resize: none;
+    margin: 10px 0;
+}
+.footer__btn {
+    background:  #544294;
+    color: #fff;
+    cursor: pointer;
+}
+
+.footer__container {
+    display: flex;
+    column-gap: 164px;
+}
+
+.footer__cal {
+    display: flex;
+    column-gap: 73px;
+}
+
+.footer__list {
+    margin-top: 76px;
+}
+
+.footer__link {
+    color: #FFFFFF;
+    transition: .5s;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.footer__link:hover {
+    color: #D57300;
+}
+
+.footer__social {
+    display: flex;
+    align-items: center;
+}
+
+.footer__social-list {
+    display: flex;
+    column-gap: 40px;
+}
